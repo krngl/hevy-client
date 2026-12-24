@@ -6,6 +6,7 @@
 
 A typed Node.js client for the [Hevy public API](https://api.hevyapp.com/docs/). Use it to read and log workouts, manage routines and
 custom exercises, and sync body measurements from your own code.
+
 - **Typed**: responses are validated with [zod](https://zod.dev) and returned as camelCase objects with `Date` timestamps.
 - **Validated input**: payloads are checked before they are sent, so a bad RPE or date fails locally instead of at the API.
 - **Complete**: every endpoint of the public API, including workout events for incremental sync.
